@@ -1,0 +1,16 @@
+# Core dependencies for YouTube script generation
+yt-dlp>=2025.9.5
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
+
+# OpenAI API for script rewriting
+openai>=1.0.0
+
+# Optional: for better token counting (if you want to install it)
+# tiktoken>=0.11.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
